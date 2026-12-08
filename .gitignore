@@ -1,0 +1,78 @@
+# From .NET Core 12 you can use the command: `dotnet new gitignore` to generate a customizable .gitignore file
+KarmakarShopBackend/KarmakarShopBackend.Shared/obj
+KarmakarShopBackend/KarmakarShopBackend.Shared/bin
+KarmakarShopBackend/.vs
+
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+
+# Visual Studio Code
+.vscode
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Visual Studio 2015
+.vs/
+
+# Compiled output
+KarmakarShopWeb/dist
+KarmakarShopWeb/tmp
+KarmakarShopWeb/out-tsc
+KarmakarShopWeb/bazel-out
+
+# Node
+KarmakarShopWeb/node_modules
+KarmakarShopWeb/npm-debug.log
+KarmakarShopWeb/yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# Miscellaneous
+KarmakarShopWeb/.angular/cache
+.sass-cache/
+KarmakarShopWeb/connect.lock
+KarmakarShopWeb/coverage
+KarmakarShopWeb/libpeerconnection.log
+KarmakarShopWeb/testem.log
+/typings
+
+# System files
+.DS_Store
+Thumbs.db

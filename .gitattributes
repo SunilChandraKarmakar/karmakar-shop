@@ -1,0 +1,6 @@
+*.db filter=lfs diff=lfs merge=lfs -text
+appsettings.json merge=ours
+kubernetes/backend.yaml merge=ours
+kubernetes/frontend.yaml merge=ours
+jenkins/jenkinsfile-CI merge=ours
+jenkins/jenkinsfile-CD merge=ours
