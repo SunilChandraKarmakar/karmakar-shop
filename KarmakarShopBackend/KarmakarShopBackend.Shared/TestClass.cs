@@ -6,6 +6,6 @@ namespace KarmakarShopBackend.Shared
 {
     public class TestClass
     {
-        public int Id { get; set; }
+        public int Id { get; set; } 
     }
 }
