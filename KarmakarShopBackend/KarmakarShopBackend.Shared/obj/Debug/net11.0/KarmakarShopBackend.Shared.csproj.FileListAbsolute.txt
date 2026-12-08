@@ -1,0 +1,16 @@
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\bin\Debug\net11.0\KarmakarShopBackend.Shared.deps.json
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\bin\Debug\net11.0\KarmakarShopBackend.Shared.dll
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\bin\Debug\net11.0\KarmakarShopBackend.Shared.pdb
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.AssemblyInfoInputs.cache
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.AssemblyInfo.cs
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.csproj.CoreCompileInputs.cache
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.dll
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\refint\KarmakarShopBackend.Shared.dll
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.pdb
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\ref\KarmakarShopBackend.Shared.dll
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\Karmakar.39B2432A.Up2Date
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.csproj.AssemblyReference.cache
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\bin\Debug\net11.0\KarmakarShopBackend.Shared.runtimeconfig.json
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\bin\Debug\net11.0\KarmakarShopBackend.Shared.runtimeconfig.dev.json
+D:\karmakar-shop\KarmakarShopBackend\KarmakarShopBackend.Shared\obj\Debug\net11.0\KarmakarShopBackend.Shared.genruntimeconfig.cache
