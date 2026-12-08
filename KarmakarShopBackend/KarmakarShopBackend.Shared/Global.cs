@@ -1,0 +1,16 @@
+﻿global using MediatR;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.AspNetCore.Builder;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.Extensions.Logging;
+global using Newtonsoft.Json;
+global using Newtonsoft.Json.Serialization;
+global using System.Net;
+global using FluentValidation.Results;
+global using AutoMapper;
+global using System.Security.Cryptography;
+global using System.Text;
+global using System.Net.Sockets;
+global using KarmakarShopBackend.Shared.Models;
