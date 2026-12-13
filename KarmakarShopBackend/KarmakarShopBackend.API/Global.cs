@@ -1,0 +1,16 @@
+﻿global using KarmakarShopBackend.Database.DatabaseContext;
+global using Microsoft.EntityFrameworkCore;
+global using KarmakarShopBackend.Model.Authentication;
+global using Microsoft.AspNetCore.Authentication.JwtBearer;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Identity;
+global using Microsoft.IdentityModel.Tokens;
+global using System.Text;
+global using NSwag.Generation.Processors;
+global using NSwag.Generation.Processors.Contexts;
+global using KarmakarShopBackend.API.Extensions;
+global using KarmakarShopBackend.Application.Configurations;
+global using KarmakarShopBackend.Shared.Exceptions;
+global using KarmakarShopBackend.Shared.Models;
+global using MediatR;
+global using Microsoft.AspNetCore.HttpOverrides;

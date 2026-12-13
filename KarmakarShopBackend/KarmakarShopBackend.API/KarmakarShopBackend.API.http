@@ -1,0 +1,11 @@
+@KarmakarShopBackend.API_HostAddress = http://localhost:5167
+
+GET {{KarmakarShopBackend.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{KarmakarShopBackend.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

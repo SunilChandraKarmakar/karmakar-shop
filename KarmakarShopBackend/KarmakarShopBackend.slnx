@@ -2,5 +2,9 @@
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
   </Folder>
+  <Project Path="KarmakarShopBackend.API/KarmakarShopBackend.API.csproj" Id="4010e766-e785-4bfc-8d28-21877f884726" />
+  <Project Path="KarmakarShopBackend.Application/KarmakarShopBackend.Application.csproj" Id="e2cf175e-8bd1-4b48-9de0-6d5b3376694c" />
+  <Project Path="KarmakarShopBackend.Database/KarmakarShopBackend.Database.csproj" Id="b854d930-b353-4f2d-8fca-829d5c692405" />
+  <Project Path="KarmakarShopBackend.Model/KarmakarShopBackend.Model.csproj" Id="0f260717-cfd2-4d3f-aa7f-c00fb0c0a74f" />
   <Project Path="KarmakarShopBackend.Shared/KarmakarShopBackend.Shared.csproj" />
 </Solution>

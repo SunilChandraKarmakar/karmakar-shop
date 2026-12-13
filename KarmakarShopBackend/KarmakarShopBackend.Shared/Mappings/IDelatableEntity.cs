@@ -2,7 +2,7 @@
 {
     public interface IDelatableEntity
     {
-        public int IsDeleted { get; set; }
+        public bool IsDeleted { get; set; }
         public DateTime? DeletedDateTime { get; set; }
     }
 }
