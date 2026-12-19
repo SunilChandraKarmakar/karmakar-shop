@@ -1,5 +1,13 @@
 # From .NET Core 12 you can use the command: `dotnet new gitignore` to generate a customizable .gitignore file
 KarmakarShopBackend/KarmakarShopBackend.API/appsettings.json
+KarmakarShopBackend/KarmakarShopBackend.API/obj
+KarmakarShopBackend/KarmakarShopBackend.API/bin
+KarmakarShopBackend/KarmakarShopBackend.Application/obj
+KarmakarShopBackend/KarmakarShopBackend.Application/bin
+KarmakarShopBackend/KarmakarShopBackend.Database/obj
+KarmakarShopBackend/KarmakarShopBackend.Database/bin
+KarmakarShopBackend/KarmakarShopBackend.Model/obj
+KarmakarShopBackend/KarmakarShopBackend.Model/bin
 KarmakarShopBackend/KarmakarShopBackend.Shared/obj
 KarmakarShopBackend/KarmakarShopBackend.Shared/bin
 KarmakarShopBackend/.vs
@@ -38,6 +46,7 @@ msbuild.wrn
 .vs/
 
 # Compiled output
+KarmakarShopWeb/.vscode
 KarmakarShopWeb/dist
 KarmakarShopWeb/tmp
 KarmakarShopWeb/out-tsc
